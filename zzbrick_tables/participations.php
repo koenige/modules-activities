@@ -28,8 +28,8 @@ $zz['fields'][2]['sql'] = 'SELECT contact_id, contact, identifier
 $zz['fields'][2]['display_field'] = 'contact';
 $zz['fields'][2]['list_append_next'] = true;
 $zz['fields'][2]['link'] = [
-	'area' => 'contacts_profile[%s]',
-	'area_fields' => ['contact_scope'],
+	'route' => 'contacts_profile[%s]',
+	'route_fields' => ['contact_scope'],
 	'fields' => ['identifier']
 ];
 $zz['fields'][2]['if']['where']['hide_in_form'] = true;
